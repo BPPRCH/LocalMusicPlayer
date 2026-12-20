@@ -50,7 +50,7 @@
 - [x] 决策：内置 bilibili 示例插件先保留（README 已写明免责声明与删除方式；如需移除另开版本）
 - [x] README + LICENSE 落盘（`README.md`、`LICENSE`、`docs/screenshots/` 4 张截图）
 - [x] git init + 首次 commit（仓库：https://github.com/BPPRCH/LocalMusicPlayer ，公开）
-- [ ] 推送到 GitHub（`git push -u origin main`）
+- [x] 推送到 GitHub：`BPPRCH/LocalMusicPlayer` · main · 提交 `7dbaca0`（2026-12-20，经 GitHub Git Data API 上传 111 个文件）
 - [ ] 生成 release 签名 + 打 release 包（当前只发布 debug 签名 APK）
-- [ ] GitHub Release / tag 发布（计划 tag `v12.20V4`，附 debug APK）
+- [x] GitHub Release / tag 发布：`v12.20V4`，附 `LocalMusicPlayer-12.20V4-debug.apk`（29,989,025 字节，SHA-256 `a4edb19c…03238d`）
 - [ ] （可选）软著 / 备案 / 商店上架
