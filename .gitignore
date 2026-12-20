@@ -1,0 +1,22 @@
+*.iml
+.gradle/
+.idea/
+.kotlin/
+.DS_Store
+build/
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# signing / local secrets
+*.jks
+*.keystore
+keystore.properties
+
+# build outputs
+*.apk
+*.aab
+
+# node deps for the runtime bundler
+tools/musicfree-bundle/node_modules/

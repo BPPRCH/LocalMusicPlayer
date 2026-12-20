@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App 名称待定项（PRD §八）：先挂工出名，定名后只改这里 -->
+    <string name="app_name">LocalMusicPlayer</string>
+
+    <!-- T21：应用作者署名（Hugo Raine），UI 通过 stringResource 引用，禁止硬编码 -->
+    <string name="app_author_name">Hugo Raine</string>
+    <string name="app_author_label">作者：%1$s</string>
+
+    <!-- T29 主导航三 Tab 标签（顶部 TabRow，无图标）：搜索 / 歌单 / 本地音乐 -->
+    <string name="tab_search">搜索</string>
+    <string name="tab_playlists">歌单</string>
+    <string name="tab_local_music">本地音乐</string>
+</resources>
